@@ -19,6 +19,8 @@ The initial four videos are by **Goulart**, as declared in their individual wger
 
 Videos are byte-for-byte originals; only filenames differ. No crop, trim, re-encoding, color change, audio removal, or watermark removal was performed. The release manifest records original URLs, byte counts, and exact SHA-256 fingerprints.
 
-You may copy and adapt these media files under their stated license, including its attribution and ShareAlike conditions. No additional app terms, login, payment requirement, DRM, or other technological restriction applies to these public copies. AsterForm branding and proprietary application code are not covered by this media license.
+The complete release manifest now includes 17 individual wger originals by Goulart under CC BY-SA 4.0, plus two bodyweight originals from [Mendeley dataset kgbb3yn47p version 1](https://data.mendeley.com/datasets/kgbb3yn47p/1), by S Ashlesh Pai, Pratham PN, Advith P, and Abhishek Mashetty under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the per-file manifest and full release attribution for all sources and fingerprints.
+
+You may copy and adapt each media file under its individual stated license. Attribution is required; ShareAlike applies only to adaptations of files marked CC BY-SA. No additional app terms, login, payment requirement, DRM, or other technological restriction applies to these public copies. AsterForm branding and proprietary application code are not covered by these media licenses.
 
 Attribution reflects the individual source records, not an independent chain-of-title guarantee. No creator or wger endorsement is implied. These educational demonstrations are not medical advice or trainer certification; suitability for an individual requires separate judgment.
